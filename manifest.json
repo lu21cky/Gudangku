@@ -1,29 +1,31 @@
 {
   "name": "GudangKu - Manajemen Stok Gudang",
   "short_name": "GudangKu",
-  "description": "Aplikasi stok gudang modern dengan sinkronisasi cloud Supabase, login Auth, barcode scanner (USB/Bluetooth & Kamera), peringatan stok menipis, dan laporan opname harian via WhatsApp.",
+  "description": "Aplikasi stok gudang modern dengan sinkronisasi cloud",
   "start_url": "./index.html",
+  "scope": "./",
   "display": "standalone",
   "orientation": "portrait-primary",
   "background_color": "#0f172a",
   "theme_color": "#1e40af",
   "icons": [
     {
-      "src": "./icons/icon-192.png",
+      "src": "./icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "./icons/icon-512.png",
+      "src": "./icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "./icons/icon.svg",
+      "src": "./icon.svg",
       "sizes": "any",
       "type": "image/svg+xml"
     }
   ]
 }
+
