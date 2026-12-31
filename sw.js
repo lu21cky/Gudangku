@@ -1,11 +1,11 @@
-const CACHE_NAME = 'gudangku-pwa-v5';
+const CACHE_NAME = 'gudangku-pwa-v6';
 const ASSETS = [
   './',
   './index.html',
   './manifest.json',
-  './icons/icon-192.png',
-  './icons/icon-512.png',
-  './icons/icon.svg'
+  './icon-192.png',
+  './icon-512.png',
+  './icon.svg'
 ];
 
 self.addEventListener('install', (event) => {
