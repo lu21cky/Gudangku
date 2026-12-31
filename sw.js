@@ -1,4 +1,4 @@
-const CACHE_NAME = 'gudangku-pwa-v6';
+const CACHE_NAME = 'gudangku-pwa-v7';
 const ASSETS = [
   './',
   './index.html',
